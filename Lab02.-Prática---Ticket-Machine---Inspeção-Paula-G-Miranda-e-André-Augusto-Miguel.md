@@ -1,6 +1,3 @@
-Welcome to the Source-Code-Inspection wiki!
-
-
 TICKET MACHINE - INSPEÇÃO
 PROF. CALEBE DE PAULA BIANCHINI
 DATA DE ENTREGA: ---
