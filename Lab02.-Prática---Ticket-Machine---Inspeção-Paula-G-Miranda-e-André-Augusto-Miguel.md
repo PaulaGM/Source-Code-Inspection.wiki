@@ -156,4 +156,6 @@ Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York
 Shull, F., 1998. Developing Techniques for Using Software Documents: A Series of Empirical Studies, Ph.D. Thesis, University of Maryland, College Park.
 
 
+**Correções dos Problemas identificados no TicketMachine:**
+
 
