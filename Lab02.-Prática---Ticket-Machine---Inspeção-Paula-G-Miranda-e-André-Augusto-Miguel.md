@@ -158,4 +158,4 @@ Shull, F., 1998. Developing Techniques for Using Software Documents: A Series of
 
 **Correções dos Problemas identificados no TicketMachine:**
 
-
+1 - Entre 1”.2: inserir” e “1.3: getSaldo”, deverá ser incluído um auto-estímulo em ticketMachine,, que deverá validar a nota inserida e retornar mensagem com o status da aceitação da nota.
