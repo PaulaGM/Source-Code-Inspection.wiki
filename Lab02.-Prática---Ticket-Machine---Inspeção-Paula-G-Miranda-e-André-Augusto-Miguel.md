@@ -155,28 +155,3 @@ Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspe�
 Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
 Shull, F., 1998. Developing Techniques for Using Software Documents: A Series of Empirical Studies, Ph.D. Thesis, University of Maryland, College Park.
 
-
-**Correções dos Problemas identificados no TicketMachine:**
-
-1- Tipo de Defeito: Omissão
-Seriedade: Média
-Observação: Não informa que a nota de papel-moeda foi aceita ou não. Deverá ser exibida uma mensagem informando.
-
-Correção:
-Entre 1”.2: inserir” e “1.3: getSaldo”, deverá ser incluído um auto-estímulo em ticketMachine,, que deverá validar a nota inserida e retornar mensagem com o status da aceitação da nota
-
--------
-2- Tipo de Defeito: Omissão
-Seriedade: médio
-Observação: O Sistema não zera o valor do saldo.
-
-Correção:
-Entre o retorno “1.1.3: getIterator” e o retorno “1.2: getTroco” deve zerar o valor do saldo com um auto-estímulo “zerarSaldo”
-
--------
-3- Tipo de Defeito: Omissão
-Seriedade: Média
-Observação: Não informa que a nota de papel-moeda foi aceita ou não. Deverá ser exibida uma mensagem informando.
-
-Correção:
-Entre 1”.2: inserir” e “1.3: getSaldo”, deverá ser incluído um auto-estímulo em ticketMachine,, que deverá validar a nota inserida e retornar mensagem com o status da aceitação da nota
